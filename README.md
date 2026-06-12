@@ -135,3 +135,4 @@ php artisan serve --host=0.0.0.0 --port=8000
 *Built with Laravel 11, PHP 8.2, SQLite and Bootstrap 5*
 
 ## Project Updates
+- Improved project structure
