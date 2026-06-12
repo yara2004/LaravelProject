@@ -88,7 +88,7 @@ php artisan serve --host=0.0.0.0 --port=8000
 - **Access:** /admin (full dashboard)
 
 ### Normal User Account
-- **Email:** yara@example.com
+- **Email:** customer@example.com
 - **Password:** password
 - **Access:** Store, cart, orders
 
@@ -132,4 +132,4 @@ php artisan serve --host=0.0.0.0 --port=8000
 
 ---
 
-*Built with Laravel 11 · PHP 8.2 · SQLite · Bootstrap 5*
+*Built with Laravel 11, PHP 8.2, SQLite and Bootstrap 5*
