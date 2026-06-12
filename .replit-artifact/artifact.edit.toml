@@ -1,0 +1,13 @@
+kind = "web"
+previewPath = "/"
+title = "Ayn Accessories"
+version = "1.0.0"
+id = "aynAccessoriesLaravel01"
+
+[[services]]
+localPort = 8000
+name = "Ayn Accessories"
+paths = ["/"]
+
+[services.development]
+run = "cd /home/runner/workspace/ayn-accessories && php artisan serve --host=0.0.0.0 --port=8000"
